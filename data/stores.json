@@ -1,0 +1,25 @@
+{
+  "stores": [
+    {"brand": "Kestrel Sports", "aliases": ["kestrel"], "unit": "A12", "category": "sportswear", "phone": "+1-555-0112",
+     "hours": {"mon_sat": "10:00-21:00", "sun": "11:00-19:00"}},
+    {"brand": "Northwind Denim", "aliases": ["northwind"], "unit": "A04", "category": "apparel", "phone": "+1-555-0104",
+     "hours": {"mon_sat": "10:00-21:00", "sun": "11:00-18:00"}},
+    {"brand": "Lumen Home", "aliases": ["lumen"], "unit": "B07", "category": "homeware", "phone": "+1-555-0207",
+     "hours": {"mon_sat": "10:00-20:00", "sun": "12:00-18:00"}},
+    {"brand": "Velvet & Vine", "aliases": ["velvet and vine", "velvet"], "unit": "B15", "category": "beauty", "phone": "+1-555-0215",
+     "hours": {"mon_sat": "10:00-21:00", "sun": "11:00-19:00"}},
+    {"brand": "Trailhead Outfitters", "aliases": ["trailhead"], "unit": "C02", "category": "outdoor", "phone": "+1-555-0302",
+     "hours": {"mon_sat": "09:00-21:00", "sun": "10:00-19:00"}},
+    {"brand": "Little Sprout Kids", "aliases": ["little sprout"], "unit": "C09", "category": "kids", "phone": "+1-555-0309",
+     "hours": {"mon_sat": "10:00-20:00", "sun": "11:00-18:00"}},
+    {"brand": "Orbit Electronics", "aliases": ["orbit"], "unit": "C14", "category": "electronics", "phone": "+1-555-0314",
+     "hours": {"mon_sat": "10:00-21:00", "sun": "11:00-19:00"}},
+    {"brand": "Pocket Pantry", "aliases": ["pocket pantry cafe"], "unit": "Food Court 3", "category": "food", "phone": "+1-555-0403",
+     "hours": {"mon_sat": "08:00-21:00", "sun": "09:00-19:00"}}
+  ],
+  "gift_cards": {
+    "4417": {"balance": 85.50, "status": "active"},
+    "9031": {"balance": 0.00, "status": "active"},
+    "2268": {"balance": 150.00, "status": "frozen"}
+  }
+}

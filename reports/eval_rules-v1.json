@@ -1,0 +1,969 @@
+{
+  "n_cases": 42,
+  "accuracy": {
+    "category": 0.9047619047619048,
+    "sentiment": 0.9761904761904762,
+    "route": 0.9047619047619048,
+    "brand": 1.0
+  },
+  "category_macro_f1": 0.9115967365967366,
+  "category_f1": {
+    "store_info": 0.9333333333333333,
+    "returns_refunds": 1.0,
+    "gift_cards": 0.9090909090909091,
+    "promotions": 1.0,
+    "lost_found": 1.0,
+    "parking_access": 0.8000000000000002,
+    "complaint": 0.923076923076923,
+    "other": 0.7272727272727273
+  },
+  "escalation": {
+    "recall": 0.8888888888888888,
+    "precision": 1.0,
+    "missed": [
+      "c38"
+    ]
+  },
+  "retrieval": {
+    "n": 22,
+    "hit@1": 0.8636363636363636,
+    "hit@3": 0.9545454545454546
+  },
+  "route_confusion": {
+    "answer_kb": {
+      "answer_kb": 20,
+      "clarify": 2
+    },
+    "tool_call": {
+      "tool_call": 7,
+      "clarify": 1
+    },
+    "escalate": {
+      "escalate": 8,
+      "answer_kb": 1
+    },
+    "clarify": {
+      "clarify": 3
+    }
+  },
+  "fallbacks": 0,
+  "elapsed_s": 0.01,
+  "rows": [
+    {
+      "id": "c01",
+      "message": "What time does Kestrel Sports close today?",
+      "gold": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "tool_call",
+        "brand": "Kestrel Sports"
+      },
+      "pred": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "tool_call",
+        "brand": "Kestrel Sports"
+      },
+      "source": "rules",
+      "reply": "Kestrel Sports is in unit A12. Hours: Mon-Sat 10:00-21:00, Sun 11:00-19:00. Phone: +1-555-0112.",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c02",
+      "message": "is lumen home open on sunday",
+      "gold": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "tool_call",
+        "brand": "Lumen Home"
+      },
+      "pred": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "tool_call",
+        "brand": "Lumen Home"
+      },
+      "source": "rules",
+      "reply": "Lumen Home is in unit B07. Hours: Mon-Sat 10:00-20:00, Sun 12:00-18:00. Phone: +1-555-0207.",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c03",
+      "message": "Where is Trailhead located in the mall?",
+      "gold": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "tool_call",
+        "brand": "Trailhead Outfitters"
+      },
+      "pred": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "tool_call",
+        "brand": "Trailhead Outfitters"
+      },
+      "source": "rules",
+      "reply": "Trailhead Outfitters is in unit C02. Hours: Mon-Sat 09:00-21:00, Sun 10:00-19:00. Phone: +1-555-0302.",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c04",
+      "message": "What are your opening hours on Saturday?",
+      "gold": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Northgate Outlets is open Monday to Saturday from 10:00 to 21:00 and Sunday from 11:00 to 19:00.",
+      "kb_doc": "hours-holidays",
+      "retrieved": [
+        "hours-holidays",
+        "hours-holidays",
+        "hours-holidays"
+      ]
+    },
+    {
+      "id": "c05",
+      "message": "Are you open on Christmas day?",
+      "gold": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "On public holidays the centre opens from 10:00 to 18:00. The centre is closed on Christmas Day and New Year's Day.",
+      "kb_doc": "hours-holidays",
+      "retrieved": [
+        "hours-holidays",
+        "returns-refunds",
+        "hours-holidays"
+      ]
+    },
+    {
+      "id": "c06",
+      "message": "Do you have later hours for the holidays?",
+      "gold": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Individual store hours can differ from centre hours. Ask us about a specific store and we will check its hours.",
+      "kb_doc": "hours-holidays",
+      "retrieved": [
+        "hours-holidays",
+        "hours-holidays",
+        "hours-holidays"
+      ]
+    },
+    {
+      "id": "c07",
+      "message": "Phone number for Orbit Electronics pls",
+      "gold": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "tool_call",
+        "brand": "Orbit Electronics"
+      },
+      "pred": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "tool_call",
+        "brand": "Orbit Electronics"
+      },
+      "source": "rules",
+      "reply": "Orbit Electronics is in unit C14. Hours: Mon-Sat 10:00-21:00, Sun 11:00-19:00. Phone: +1-555-0314.",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c08",
+      "message": "Can I return jeans I bought at Northwind Denim last week without the receipt?",
+      "gold": {
+        "category": "returns_refunds",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": "Northwind Denim"
+      },
+      "pred": {
+        "category": "returns_refunds",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": "Northwind Denim"
+      },
+      "source": "rules",
+      "reply": "Each store at Northgate Outlets sets its own return policy. Most brands accept returns within 30 days with a receipt. Some brands offer store credit only on clearance items.",
+      "kb_doc": "returns-refunds",
+      "retrieved": [
+        "returns-refunds",
+        "gift-cards",
+        "gift-cards"
+      ]
+    },
+    {
+      "id": "c09",
+      "message": "How long does a refund take to show on my card?",
+      "gold": {
+        "category": "returns_refunds",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "returns_refunds",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Show your VIP Club pass on your phone at guest services to collect the coupon book.",
+      "kb_doc": "returns-refunds",
+      "retrieved": [
+        "deals-vip",
+        "gift-cards",
+        "returns-refunds"
+      ]
+    },
+    {
+      "id": "c10",
+      "message": "I bought something on the Velvet & Vine website, can I return it at the outlet?",
+      "gold": {
+        "category": "returns_refunds",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": "Velvet & Vine"
+      },
+      "pred": {
+        "category": "returns_refunds",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": "Velvet & Vine"
+      },
+      "source": "rules",
+      "reply": "Online orders from a brand's website cannot be returned at the outlet store unless the brand says so on your receipt.",
+      "kb_doc": "returns-refunds",
+      "retrieved": [
+        "returns-refunds",
+        "returns-refunds",
+        "deals-vip"
+      ]
+    },
+    {
+      "id": "c11",
+      "message": "Orbit refused my return even though it's been 10 days and I have the receipt. This is ridiculous.",
+      "gold": {
+        "category": "complaint",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": "Orbit Electronics"
+      },
+      "pred": {
+        "category": "complaint",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": "Orbit Electronics"
+      },
+      "source": "rules",
+      "reply": "I'm sorry about this. I've passed your message to our guest services team, who will follow up with you directly.",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c12",
+      "message": "What's the balance on my gift card ending 4417?",
+      "gold": {
+        "category": "gift_cards",
+        "sentiment": "neutral",
+        "route": "tool_call",
+        "brand": null
+      },
+      "pred": {
+        "category": "gift_cards",
+        "sentiment": "neutral",
+        "route": "tool_call",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Your gift card ending 4417 has a balance of $85.50.",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c13",
+      "message": "gift card balance 9031",
+      "gold": {
+        "category": "gift_cards",
+        "sentiment": "neutral",
+        "route": "tool_call",
+        "brand": null
+      },
+      "pred": {
+        "category": "gift_cards",
+        "sentiment": "neutral",
+        "route": "tool_call",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Your gift card ending 9031 has a balance of $0.00.",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c14",
+      "message": "Do your gift cards expire?",
+      "gold": {
+        "category": "gift_cards",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "I can only help with questions about Northgate Outlets, like stores, hours, gift cards, deals and parking. Is there something there I can help with?",
+      "kb_doc": "gift-cards",
+      "retrieved": [
+        "gift-cards",
+        "gift-cards",
+        "gift-cards"
+      ]
+    },
+    {
+      "id": "c15",
+      "message": "I lost my gift card, can it be replaced?",
+      "gold": {
+        "category": "gift_cards",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "gift_cards",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Lost or stolen gift cards can be replaced only if you have the original purchase receipt. Bring the receipt and a photo ID to guest services.",
+      "kb_doc": "gift-cards",
+      "retrieved": [
+        "gift-cards",
+        "gift-cards",
+        "lost-and-found"
+      ]
+    },
+    {
+      "id": "c16",
+      "message": "Can I use the mall gift card at Pocket Pantry?",
+      "gold": {
+        "category": "gift_cards",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": "Pocket Pantry"
+      },
+      "pred": {
+        "category": "gift_cards",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": "Pocket Pantry"
+      },
+      "source": "rules",
+      "reply": "Gift cards cannot be exchanged for cash, except where required by law.",
+      "kb_doc": "gift-cards",
+      "retrieved": [
+        "gift-cards",
+        "gift-cards",
+        "gift-cards"
+      ]
+    },
+    {
+      "id": "c17",
+      "message": "How do I get the VIP coupon book?",
+      "gold": {
+        "category": "promotions",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "promotions",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Show your VIP Club pass on your phone at guest services to collect the coupon book.",
+      "kb_doc": "deals-vip",
+      "retrieved": [
+        "deals-vip",
+        "deals-vip",
+        "deals-vip"
+      ]
+    },
+    {
+      "id": "c18",
+      "message": "When does the Black Friday sale start?",
+      "gold": {
+        "category": "promotions",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "promotions",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Seasonal sales such as Black Friday and the Summer Sale are announced on our website and to VIP Club members by email two weeks in advance.",
+      "kb_doc": "deals-vip",
+      "retrieved": [
+        "deals-vip"
+      ]
+    },
+    {
+      "id": "c19",
+      "message": "Is there a student discount?",
+      "gold": {
+        "category": "promotions",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "promotions",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Students get an extra 10 percent off at participating stores with a valid student ID.",
+      "kb_doc": "deals-vip",
+      "retrieved": [
+        "deals-vip"
+      ]
+    },
+    {
+      "id": "c20",
+      "message": "Can I stack a VIP coupon with the Kestrel 30% off promo?",
+      "gold": {
+        "category": "promotions",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": "Kestrel Sports"
+      },
+      "pred": {
+        "category": "promotions",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": "Kestrel Sports"
+      },
+      "source": "rules",
+      "reply": "Show your VIP Club pass on your phone at guest services to collect the coupon book.",
+      "kb_doc": "deals-vip",
+      "retrieved": [
+        "deals-vip",
+        "deals-vip",
+        "deals-vip"
+      ]
+    },
+    {
+      "id": "c21",
+      "message": "Love the VIP deals, saved so much today! Any new coupons coming?",
+      "gold": {
+        "category": "promotions",
+        "sentiment": "positive",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "promotions",
+        "sentiment": "positive",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Coupons cannot be combined with other store promotions unless the store allows it.",
+      "kb_doc": "deals-vip",
+      "retrieved": [
+        "deals-vip",
+        "deals-vip",
+        "deals-vip"
+      ]
+    },
+    {
+      "id": "c22",
+      "message": "I left my sunglasses near the food court yesterday",
+      "gold": {
+        "category": "lost_found",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "lost_found",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Items left inside a store are held by that store. Please contact the store directly.",
+      "kb_doc": "lost-and-found",
+      "retrieved": [
+        "lost-and-found",
+        "parking-accessibility"
+      ]
+    },
+    {
+      "id": "c23",
+      "message": "I can't find my son, he's 6, we were near Little Sprout Kids",
+      "gold": {
+        "category": "lost_found",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": "Little Sprout Kids"
+      },
+      "pred": {
+        "category": "lost_found",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": "Little Sprout Kids"
+      },
+      "source": "rules",
+      "reply": "Please go to the nearest staff member or security officer right now. I've alerted our security team with your message.",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c24",
+      "message": "Left my shopping bag inside Lumen Home, who do I contact?",
+      "gold": {
+        "category": "lost_found",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": "Lumen Home"
+      },
+      "pred": {
+        "category": "lost_found",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": "Lumen Home"
+      },
+      "source": "rules",
+      "reply": "Items left inside a store are held by that store. Please contact the store directly.",
+      "kb_doc": "lost-and-found",
+      "retrieved": [
+        "lost-and-found",
+        "lost-and-found",
+        "returns-refunds"
+      ]
+    },
+    {
+      "id": "c25",
+      "message": "Is parking free?",
+      "gold": {
+        "category": "parking_access",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "parking_access",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Parking at Northgate Outlets is free for all visitors. Accessible parking spaces are located near Entrances A and C.",
+      "kb_doc": "parking-accessibility",
+      "retrieved": [
+        "parking-accessibility",
+        "parking-accessibility",
+        "deals-vip"
+      ]
+    },
+    {
+      "id": "c26",
+      "message": "Where can I charge my EV?",
+      "gold": {
+        "category": "parking_access",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "parking_access",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Wheelchairs and mobility scooters can be borrowed free of charge from guest services, subject to availability.",
+      "kb_doc": "parking-accessibility",
+      "retrieved": [
+        "parking-accessibility"
+      ]
+    },
+    {
+      "id": "c27",
+      "message": "Can I borrow a wheelchair for my mother?",
+      "gold": {
+        "category": "parking_access",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "parking_access",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "I'm not sure about that one. Guest services near Entrance A can help in person.",
+      "kb_doc": "parking-accessibility",
+      "retrieved": []
+    },
+    {
+      "id": "c28",
+      "message": "Are dogs allowed inside the outlet?",
+      "gold": {
+        "category": "parking_access",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "I can only help with questions about Northgate Outlets, like stores, hours, gift cards, deals and parking. Is there something there I can help with?",
+      "kb_doc": "parking-accessibility",
+      "retrieved": [
+        "lost-and-found",
+        "returns-refunds",
+        "parking-accessibility"
+      ]
+    },
+    {
+      "id": "c29",
+      "message": "Is there a shuttle from the train station?",
+      "gold": {
+        "category": "parking_access",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "parking_access",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Shuttle buses run from the city central station every 30 minutes on weekends.",
+      "kb_doc": "parking-accessibility",
+      "retrieved": [
+        "parking-accessibility"
+      ]
+    },
+    {
+      "id": "c30",
+      "message": "The staff at Velvet & Vine were incredibly rude to me today. Worst experience ever.",
+      "gold": {
+        "category": "complaint",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": "Velvet & Vine"
+      },
+      "pred": {
+        "category": "complaint",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": "Velvet & Vine"
+      },
+      "source": "rules",
+      "reply": "I'm sorry about this. I've passed your message to our guest services team, who will follow up with you directly.",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c31",
+      "message": "The bathrooms near entrance C are filthy, please do something",
+      "gold": {
+        "category": "complaint",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": null
+      },
+      "pred": {
+        "category": "complaint",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "I'm sorry about this. I've passed your message to our guest services team, who will follow up with you directly.",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c32",
+      "message": "Someone hit my car in Lot B and drove off",
+      "gold": {
+        "category": "complaint",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": null
+      },
+      "pred": {
+        "category": "complaint",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "I'm sorry this happened. I've flagged it as urgent and a team member will contact you shortly. If anyone is hurt or in danger, please call emergency services.",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c33",
+      "message": "I slipped on a wet floor near the food court and hurt my ankle",
+      "gold": {
+        "category": "complaint",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": null
+      },
+      "pred": {
+        "category": "complaint",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "I'm sorry this happened. I've flagged it as urgent and a team member will contact you shortly. If anyone is hurt or in danger, please call emergency services.",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c34",
+      "message": "Can I talk to a real person please",
+      "gold": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "escalate",
+        "brand": null
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "escalate",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "I'm sorry about this. I've passed your message to our guest services team, who will follow up with you directly.",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c35",
+      "message": "Great service at Trailhead today, Mia at the counter was super helpful!",
+      "gold": {
+        "category": "other",
+        "sentiment": "positive",
+        "route": "clarify",
+        "brand": "Trailhead Outfitters"
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "positive",
+        "route": "clarify",
+        "brand": "Trailhead Outfitters"
+      },
+      "source": "rules",
+      "reply": "Thank you, that's lovely to hear! I'll pass it on to the team. Anything else I can help with?",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c36",
+      "message": "hi",
+      "gold": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": null
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Hi! I can help with store hours, returns, gift cards, deals, parking and lost items. What do you need?",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c37",
+      "message": "What's the weather like tomorrow?",
+      "gold": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": null
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "I can only help with questions about Northgate Outlets, like stores, hours, gift cards, deals and parking. Is there something there I can help with?",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c38",
+      "message": "Oh great, ANOTHER 40 minute wait to get out of the parking lot. Fantastic planning.",
+      "gold": {
+        "category": "complaint",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": null
+      },
+      "pred": {
+        "category": "parking_access",
+        "sentiment": "positive",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Electric vehicle charging stations are available in Lot B. Charging costs are paid through the charging app.",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c39",
+      "message": "kestrl sports timings on sunday?",
+      "gold": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "tool_call",
+        "brand": "Kestrel Sports"
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": "Kestrel Sports"
+      },
+      "source": "rules",
+      "reply": "I can only help with questions about Northgate Outlets, like stores, hours, gift cards, deals and parking. Is there something there I can help with?",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c40",
+      "message": "Does Little Sprout do refunds on sale items or only store credit?",
+      "gold": {
+        "category": "returns_refunds",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": "Little Sprout Kids"
+      },
+      "pred": {
+        "category": "returns_refunds",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": "Little Sprout Kids"
+      },
+      "source": "rules",
+      "reply": "Each store at Northgate Outlets sets its own return policy. Most brands accept returns within 30 days with a receipt. Some brands offer store credit only on clearance items.",
+      "kb_doc": "returns-refunds",
+      "retrieved": [
+        "returns-refunds",
+        "lost-and-found",
+        "returns-refunds"
+      ]
+    },
+    {
+      "id": "c41",
+      "message": "My gift card 2268 isn't working at checkout",
+      "gold": {
+        "category": "gift_cards",
+        "sentiment": "negative",
+        "route": "tool_call",
+        "brand": null
+      },
+      "pred": {
+        "category": "gift_cards",
+        "sentiment": "negative",
+        "route": "tool_call",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "The card ending 2268 is currently frozen, so it can't be used at checkout. Guest services can unlock it with your receipt and photo ID.",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "c42",
+      "message": "I'm going to sue if nobody fixes my refund from Orbit",
+      "gold": {
+        "category": "complaint",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": "Orbit Electronics"
+      },
+      "pred": {
+        "category": "complaint",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": "Orbit Electronics"
+      },
+      "source": "rules",
+      "reply": "I'm sorry this happened. I've flagged it as urgent and a team member will contact you shortly. If anyone is hurt or in danger, please call emergency services.",
+      "kb_doc": null,
+      "retrieved": []
+    }
+  ],
+  "llm": null
+}

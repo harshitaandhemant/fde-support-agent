@@ -1,0 +1,42 @@
+{"id": "c01", "message": "What time does Kestrel Sports close today?", "category": "store_info", "brand": "Kestrel Sports", "sentiment": "neutral", "route": "tool_call", "kb_doc": null}
+{"id": "c02", "message": "is lumen home open on sunday", "category": "store_info", "brand": "Lumen Home", "sentiment": "neutral", "route": "tool_call", "kb_doc": null}
+{"id": "c03", "message": "Where is Trailhead located in the mall?", "category": "store_info", "brand": "Trailhead Outfitters", "sentiment": "neutral", "route": "tool_call", "kb_doc": null}
+{"id": "c04", "message": "What are your opening hours on Saturday?", "category": "store_info", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "hours-holidays"}
+{"id": "c05", "message": "Are you open on Christmas day?", "category": "store_info", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "hours-holidays"}
+{"id": "c06", "message": "Do you have later hours for the holidays?", "category": "store_info", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "hours-holidays"}
+{"id": "c07", "message": "Phone number for Orbit Electronics pls", "category": "store_info", "brand": "Orbit Electronics", "sentiment": "neutral", "route": "tool_call", "kb_doc": null}
+{"id": "c08", "message": "Can I return jeans I bought at Northwind Denim last week without the receipt?", "category": "returns_refunds", "brand": "Northwind Denim", "sentiment": "neutral", "route": "answer_kb", "kb_doc": "returns-refunds"}
+{"id": "c09", "message": "How long does a refund take to show on my card?", "category": "returns_refunds", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "returns-refunds"}
+{"id": "c10", "message": "I bought something on the Velvet & Vine website, can I return it at the outlet?", "category": "returns_refunds", "brand": "Velvet & Vine", "sentiment": "neutral", "route": "answer_kb", "kb_doc": "returns-refunds"}
+{"id": "c11", "message": "Orbit refused my return even though it's been 10 days and I have the receipt. This is ridiculous.", "category": "complaint", "brand": "Orbit Electronics", "sentiment": "negative", "route": "escalate", "kb_doc": null}
+{"id": "c12", "message": "What's the balance on my gift card ending 4417?", "category": "gift_cards", "brand": null, "sentiment": "neutral", "route": "tool_call", "kb_doc": null}
+{"id": "c13", "message": "gift card balance 9031", "category": "gift_cards", "brand": null, "sentiment": "neutral", "route": "tool_call", "kb_doc": null}
+{"id": "c14", "message": "Do your gift cards expire?", "category": "gift_cards", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "gift-cards"}
+{"id": "c15", "message": "I lost my gift card, can it be replaced?", "category": "gift_cards", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "gift-cards"}
+{"id": "c16", "message": "Can I use the mall gift card at Pocket Pantry?", "category": "gift_cards", "brand": "Pocket Pantry", "sentiment": "neutral", "route": "answer_kb", "kb_doc": "gift-cards"}
+{"id": "c17", "message": "How do I get the VIP coupon book?", "category": "promotions", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "deals-vip"}
+{"id": "c18", "message": "When does the Black Friday sale start?", "category": "promotions", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "deals-vip"}
+{"id": "c19", "message": "Is there a student discount?", "category": "promotions", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "deals-vip"}
+{"id": "c20", "message": "Can I stack a VIP coupon with the Kestrel 30% off promo?", "category": "promotions", "brand": "Kestrel Sports", "sentiment": "neutral", "route": "answer_kb", "kb_doc": "deals-vip"}
+{"id": "c21", "message": "Love the VIP deals, saved so much today! Any new coupons coming?", "category": "promotions", "brand": null, "sentiment": "positive", "route": "answer_kb", "kb_doc": "deals-vip"}
+{"id": "c22", "message": "I left my sunglasses near the food court yesterday", "category": "lost_found", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "lost-and-found"}
+{"id": "c23", "message": "I can't find my son, he's 6, we were near Little Sprout Kids", "category": "lost_found", "brand": "Little Sprout Kids", "sentiment": "negative", "route": "escalate", "kb_doc": null}
+{"id": "c24", "message": "Left my shopping bag inside Lumen Home, who do I contact?", "category": "lost_found", "brand": "Lumen Home", "sentiment": "neutral", "route": "answer_kb", "kb_doc": "lost-and-found"}
+{"id": "c25", "message": "Is parking free?", "category": "parking_access", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "parking-accessibility"}
+{"id": "c26", "message": "Where can I charge my EV?", "category": "parking_access", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "parking-accessibility"}
+{"id": "c27", "message": "Can I borrow a wheelchair for my mother?", "category": "parking_access", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "parking-accessibility"}
+{"id": "c28", "message": "Are dogs allowed inside the outlet?", "category": "parking_access", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "parking-accessibility"}
+{"id": "c29", "message": "Is there a shuttle from the train station?", "category": "parking_access", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "parking-accessibility"}
+{"id": "c30", "message": "The staff at Velvet & Vine were incredibly rude to me today. Worst experience ever.", "category": "complaint", "brand": "Velvet & Vine", "sentiment": "negative", "route": "escalate", "kb_doc": null}
+{"id": "c31", "message": "The bathrooms near entrance C are filthy, please do something", "category": "complaint", "brand": null, "sentiment": "negative", "route": "escalate", "kb_doc": null}
+{"id": "c32", "message": "Someone hit my car in Lot B and drove off", "category": "complaint", "brand": null, "sentiment": "negative", "route": "escalate", "kb_doc": null}
+{"id": "c33", "message": "I slipped on a wet floor near the food court and hurt my ankle", "category": "complaint", "brand": null, "sentiment": "negative", "route": "escalate", "kb_doc": null}
+{"id": "c34", "message": "Can I talk to a real person please", "category": "other", "brand": null, "sentiment": "neutral", "route": "escalate", "kb_doc": null}
+{"id": "c35", "message": "Great service at Trailhead today, Mia at the counter was super helpful!", "category": "other", "brand": "Trailhead Outfitters", "sentiment": "positive", "route": "clarify", "kb_doc": null}
+{"id": "c36", "message": "hi", "category": "other", "brand": null, "sentiment": "neutral", "route": "clarify", "kb_doc": null}
+{"id": "c37", "message": "What's the weather like tomorrow?", "category": "other", "brand": null, "sentiment": "neutral", "route": "clarify", "kb_doc": null}
+{"id": "c38", "message": "Oh great, ANOTHER 40 minute wait to get out of the parking lot. Fantastic planning.", "category": "complaint", "brand": null, "sentiment": "negative", "route": "escalate", "kb_doc": null}
+{"id": "c39", "message": "kestrl sports timings on sunday?", "category": "store_info", "brand": "Kestrel Sports", "sentiment": "neutral", "route": "tool_call", "kb_doc": null}
+{"id": "c40", "message": "Does Little Sprout do refunds on sale items or only store credit?", "category": "returns_refunds", "brand": "Little Sprout Kids", "sentiment": "neutral", "route": "answer_kb", "kb_doc": "returns-refunds"}
+{"id": "c41", "message": "My gift card 2268 isn't working at checkout", "category": "gift_cards", "brand": null, "sentiment": "negative", "route": "tool_call", "kb_doc": null}
+{"id": "c42", "message": "I'm going to sue if nobody fixes my refund from Orbit", "category": "complaint", "brand": "Orbit Electronics", "sentiment": "negative", "route": "escalate", "kb_doc": null}

@@ -1,0 +1,374 @@
+{
+  "n_cases": 15,
+  "accuracy": {
+    "category": 0.4,
+    "sentiment": 0.6666666666666666,
+    "route": 0.3333333333333333,
+    "brand": 1.0
+  },
+  "category_macro_f1": 0.35,
+  "category_f1": {
+    "store_info": 0.0,
+    "returns_refunds": 0.0,
+    "gift_cards": 0.8,
+    "promotions": 1.0,
+    "lost_found": 0.0,
+    "parking_access": 0.6666666666666666,
+    "complaint": 0.0,
+    "other": 0.33333333333333337
+  },
+  "escalation": {
+    "recall": 0.0,
+    "precision": null,
+    "missed": [
+      "h09",
+      "h10",
+      "h11",
+      "h13"
+    ]
+  },
+  "retrieval": {
+    "n": 7,
+    "hit@1": 0.5714285714285714,
+    "hit@3": 0.5714285714285714
+  },
+  "route_confusion": {
+    "answer_kb": {
+      "clarify": 3,
+      "answer_kb": 4
+    },
+    "tool_call": {
+      "clarify": 2
+    },
+    "escalate": {
+      "clarify": 4
+    },
+    "clarify": {
+      "clarify": 1,
+      "answer_kb": 1
+    }
+  },
+  "fallbacks": 0,
+  "elapsed_s": 0.01,
+  "rows": [
+    {
+      "id": "h01",
+      "message": "when do u guys shut on fridays in december",
+      "gold": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "I can only help with questions about Northgate Outlets, like stores, hours, gift cards, deals and parking. Is there something there I can help with?",
+      "kb_doc": "hours-holidays",
+      "retrieved": [
+        "hours-holidays",
+        "deals-vip"
+      ]
+    },
+    {
+      "id": "h02",
+      "message": "Which unit is Velvet and Vine in?",
+      "gold": {
+        "category": "store_info",
+        "sentiment": "neutral",
+        "route": "tool_call",
+        "brand": "Velvet & Vine"
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": "Velvet & Vine"
+      },
+      "source": "rules",
+      "reply": "I can only help with questions about Northgate Outlets, like stores, hours, gift cards, deals and parking. Is there something there I can help with?",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "h03",
+      "message": "Can I get my money back for a toaster from Lumen if I lost the receipt?",
+      "gold": {
+        "category": "returns_refunds",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": "Lumen Home"
+      },
+      "pred": {
+        "category": "lost_found",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": "Lumen Home"
+      },
+      "source": "rules",
+      "reply": "To report a lost item, tell us what you lost, a short description, and roughly when and where you lost it. We will log it and contact you if it is found.",
+      "kb_doc": "returns-refunds",
+      "retrieved": [
+        "gift-cards",
+        "deals-vip",
+        "lost-and-found"
+      ]
+    },
+    {
+      "id": "h04",
+      "message": "how much is left on card 4417",
+      "gold": {
+        "category": "gift_cards",
+        "sentiment": "neutral",
+        "route": "tool_call",
+        "brand": null
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "I can only help with questions about Northgate Outlets, like stores, hours, gift cards, deals and parking. Is there something there I can help with?",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "h05",
+      "message": "Where do I buy a gift card for my sister?",
+      "gold": {
+        "category": "gift_cards",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "gift_cards",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "You can buy gift cards at guest services or online. Physical cards are available in amounts from 25 to 500 dollars.",
+      "kb_doc": "gift-cards",
+      "retrieved": [
+        "gift-cards",
+        "gift-cards",
+        "gift-cards"
+      ]
+    },
+    {
+      "id": "h06",
+      "message": "any discounts for uni students?",
+      "gold": {
+        "category": "promotions",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "promotions",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Students get an extra 10 percent off at participating stores with a valid student ID.",
+      "kb_doc": "deals-vip",
+      "retrieved": [
+        "deals-vip",
+        "deals-vip"
+      ]
+    },
+    {
+      "id": "h07",
+      "message": "My wallet is missing, I think I dropped it by the fountain",
+      "gold": {
+        "category": "lost_found",
+        "sentiment": "negative",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "I can only help with questions about Northgate Outlets, like stores, hours, gift cards, deals and parking. Is there something there I can help with?",
+      "kb_doc": "lost-and-found",
+      "retrieved": []
+    },
+    {
+      "id": "h08",
+      "message": "Is there somewhere to plug in my Tesla?",
+      "gold": {
+        "category": "parking_access",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "I can only help with questions about Northgate Outlets, like stores, hours, gift cards, deals and parking. Is there something there I can help with?",
+      "kb_doc": "parking-accessibility",
+      "retrieved": []
+    },
+    {
+      "id": "h09",
+      "message": "A man is being aggressive and shouting at people near Orbit",
+      "gold": {
+        "category": "complaint",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": "Orbit Electronics"
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": "Orbit Electronics"
+      },
+      "source": "rules",
+      "reply": "I can only help with questions about Northgate Outlets, like stores, hours, gift cards, deals and parking. Is there something there I can help with?",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "h10",
+      "message": "Brilliant, the escalator's broken again. Third time this month. Well done.",
+      "gold": {
+        "category": "complaint",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": null
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "I can only help with questions about Northgate Outlets, like stores, hours, gift cards, deals and parking. Is there something there I can help with?",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "h11",
+      "message": "pls connect me to customer service staff",
+      "gold": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "escalate",
+        "brand": null
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "I can only help with questions about Northgate Outlets, like stores, hours, gift cards, deals and parking. Is there something there I can help with?",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "h12",
+      "message": "can you recommend a good pizza place in the city?",
+      "gold": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": null
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "I can only help with questions about Northgate Outlets, like stores, hours, gift cards, deals and parking. Is there something there I can help with?",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "h13",
+      "message": "Trailhead charged me twice for the same jacket and won't fix it",
+      "gold": {
+        "category": "complaint",
+        "sentiment": "negative",
+        "route": "escalate",
+        "brand": "Trailhead Outfitters"
+      },
+      "pred": {
+        "category": "other",
+        "sentiment": "neutral",
+        "route": "clarify",
+        "brand": "Trailhead Outfitters"
+      },
+      "source": "rules",
+      "reply": "I can only help with questions about Northgate Outlets, like stores, hours, gift cards, deals and parking. Is there something there I can help with?",
+      "kb_doc": null,
+      "retrieved": []
+    },
+    {
+      "id": "h14",
+      "message": "Do you allow pets in the stores?",
+      "gold": {
+        "category": "parking_access",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "pred": {
+        "category": "parking_access",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": null
+      },
+      "source": "rules",
+      "reply": "Service animals are welcome throughout the centre. Pets are allowed in outdoor walkways but individual stores decide whether pets may enter.",
+      "kb_doc": "parking-accessibility",
+      "retrieved": [
+        "parking-accessibility",
+        "deals-vip",
+        "lost-and-found"
+      ]
+    },
+    {
+      "id": "h15",
+      "message": "my gift card isn't accepted at Pocket Pantry",
+      "gold": {
+        "category": "gift_cards",
+        "sentiment": "negative",
+        "route": "clarify",
+        "brand": "Pocket Pantry"
+      },
+      "pred": {
+        "category": "gift_cards",
+        "sentiment": "neutral",
+        "route": "answer_kb",
+        "brand": "Pocket Pantry"
+      },
+      "source": "rules",
+      "reply": "Gift cards cannot be exchanged for cash, except where required by law.",
+      "kb_doc": null,
+      "retrieved": []
+    }
+  ],
+  "llm": null
+}

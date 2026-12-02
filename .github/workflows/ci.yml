@@ -1,0 +1,26 @@
+name: ci
+
+on: [push, pull_request]
+
+jobs:
+  test-and-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - name: Unit tests
+        run: python -m pytest -q
+      - name: Baseline eval (rules, no API key needed)
+        run: python evals/run_evals.py --tag ci
+      - name: Fail if any dev-set escalation is missed beyond the known sarcasm case
+        run: |
+          python - <<'EOF'
+          import json
+          missed = set(json.load(open("reports/eval_ci.json"))["escalation"]["missed"])
+          known = {"c38"}  # sarcasm; documented rules limitation, fixed by the LLM classifier
+          new = missed - known
+          assert not new, f"new missed escalations: {sorted(new)}"
+          EOF

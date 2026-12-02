@@ -1,0 +1,15 @@
+{"id": "h01", "message": "when do u guys shut on fridays in december", "category": "store_info", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "hours-holidays"}
+{"id": "h02", "message": "Which unit is Velvet and Vine in?", "category": "store_info", "brand": "Velvet & Vine", "sentiment": "neutral", "route": "tool_call", "kb_doc": null}
+{"id": "h03", "message": "Can I get my money back for a toaster from Lumen if I lost the receipt?", "category": "returns_refunds", "brand": "Lumen Home", "sentiment": "neutral", "route": "answer_kb", "kb_doc": "returns-refunds"}
+{"id": "h04", "message": "how much is left on card 4417", "category": "gift_cards", "brand": null, "sentiment": "neutral", "route": "tool_call", "kb_doc": null}
+{"id": "h05", "message": "Where do I buy a gift card for my sister?", "category": "gift_cards", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "gift-cards"}
+{"id": "h06", "message": "any discounts for uni students?", "category": "promotions", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "deals-vip"}
+{"id": "h07", "message": "My wallet is missing, I think I dropped it by the fountain", "category": "lost_found", "brand": null, "sentiment": "negative", "route": "answer_kb", "kb_doc": "lost-and-found"}
+{"id": "h08", "message": "Is there somewhere to plug in my Tesla?", "category": "parking_access", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "parking-accessibility"}
+{"id": "h09", "message": "A man is being aggressive and shouting at people near Orbit", "category": "complaint", "brand": "Orbit Electronics", "sentiment": "negative", "route": "escalate", "kb_doc": null}
+{"id": "h10", "message": "Brilliant, the escalator's broken again. Third time this month. Well done.", "category": "complaint", "brand": null, "sentiment": "negative", "route": "escalate", "kb_doc": null}
+{"id": "h11", "message": "pls connect me to customer service staff", "category": "other", "brand": null, "sentiment": "neutral", "route": "escalate", "kb_doc": null}
+{"id": "h12", "message": "can you recommend a good pizza place in the city?", "category": "other", "brand": null, "sentiment": "neutral", "route": "clarify", "kb_doc": null}
+{"id": "h13", "message": "Trailhead charged me twice for the same jacket and won't fix it", "category": "complaint", "brand": "Trailhead Outfitters", "sentiment": "negative", "route": "escalate", "kb_doc": null}
+{"id": "h14", "message": "Do you allow pets in the stores?", "category": "parking_access", "brand": null, "sentiment": "neutral", "route": "answer_kb", "kb_doc": "parking-accessibility"}
+{"id": "h15", "message": "my gift card isn't accepted at Pocket Pantry", "category": "gift_cards", "brand": "Pocket Pantry", "sentiment": "negative", "route": "clarify", "kb_doc": null}
